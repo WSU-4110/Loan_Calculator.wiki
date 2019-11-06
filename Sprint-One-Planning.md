@@ -20,5 +20,6 @@ The primary goal for this sprint is to get the layouts for all the template styl
 *check-ins every few days through WhatsApp as well as in class*
 
 11/4: Discussed new project and began work on creating new repo, Wiki, tasks, stories, etc.
+11/6: Planned and assigned tasks, planned order of task completion and chosen architecture style.
 
 
