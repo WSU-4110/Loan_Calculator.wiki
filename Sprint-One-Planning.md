@@ -5,7 +5,14 @@ The primary goal for this sprint is to get the layouts for all the template styl
 1. 
 
 # Tasks
-1. 
+1. Create database to be linked with calculator program
+2. Fill database with relevant university, program, and cost information 
+3. Create basic C# program form
+4. Create buttons to link to secondary pages
+5. Create existing loans page
+6. Create functions to calculate existing loan information
+7. Create new loans page
+8. Create functions to calculate new loan information
 
 # Team Capacity
 **Asia**: 2 hours outside of class weekly.
