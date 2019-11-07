@@ -1,5 +1,5 @@
 # Primary Goal
-The primary goal for this sprint is create forms for new and existing loans and functions to calculate loan information for student loans.
+The primary goal for this sprint is to create forms for new and existing loans and functions to calculate loan information for student loans.
 
 # User Stories
 1. 
