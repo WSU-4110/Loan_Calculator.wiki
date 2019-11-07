@@ -8,8 +8,8 @@ The primary goal for this sprint is to create forms for new and existing loans a
 4.
 5. As a user, I want to be able to input information about my existing student loans.
 6. As a user, I want to be able to receive information regarding the life of my loan and see how much interest is being compounded over the extent of the loan.
-7.
-8.
+7.As a user, I want to be able to add new loan information for any loans I want to take.
+8.As a user, I want to view information that will show me the interest and an estimated time of how long it will take me to pay it off. 
 
 # Tasks
 1. Create database to be linked with calculator program
