@@ -1,8 +1,15 @@
 # Primary Goal
-The primary goal for this sprint is to get the layouts for all the template styles done and to allow them to be chosen and viewed. 
+The primary goal for this sprint is create forms for new and existing loans and functions to calculate loan information for student loans.
 
 # User Stories
 1. 
+2.
+3.
+4.
+5. As a user, I want to be able to input information about my existing student loans.
+6. As a user, I want to be able to receive information regarding the life of my loan and see how much interest is being compounded over the extent of the loan.
+7.
+8.
 
 # Tasks
 1. Create database to be linked with calculator program
