@@ -2,27 +2,26 @@
 The primary goal for this sprint is to create forms for new and existing loans and functions to calculate loan information for student loans.
 
 # User Stories
-1. As a user, I want to be able to view a database with current university information.
-2. As a user, I want to be able to be able to compare costs between universities based on info in the database.
-3. As a user, I want to have a simple non-cluttered GUI for a loan calculator.
-4. As a user, I want to be able to choose to create a new loan or enter an existing loan to do calculations on.
-5. As a user, I want to be able to input information about my existing student loans.
-6. As a user, I want to be able to receive information regarding the life of my loan and see how much interest is being compounded over the extent of the loan.
-7. As a user, I want to be able to add new loan information for any loans I want to take.
-8. As a user, I want to view information that will show me the interest and an estimated time of how long it will take me to pay it off. 
-
+1. As a user, I want to have a simple non-cluttered GUI for a loan calculator.
+2. As a user, I want to be able to choose to create a new loan or enter an existing loan to do calculations on.
+3. As a user, I want to be able to input information about my existing student loans.
+4. As a user, I want to be able to receive information regarding the life of my loan and see how much interest is being compounded over the extent of the loan.
+5. As a user, I want to be able to add new loan information for any loans I want to take.
+6. As a user, I want to view information that will show me the interest and an estimated time of how long it will take me to pay it off. 
+7. As a user, I want to be able to view a database with current university information.
+8. As a user, I want to be able to be able to compare costs between universities based on info in the database.
 
 
 
 # Tasks
-1. Create database to be linked with calculator program
-2. Fill database with relevant university, program, and cost information 
-3. Create basic C# program form
-4. Create buttons to link to secondary pages
-5. Create existing loans page
-6. Create functions to calculate existing loan information
-7. Create new loans page
-8. Create functions to calculate new loan information
+1. Create basic C# program form
+2. Create buttons to link to secondary pages
+3. Create existing loans page
+4. Create functions to calculate existing loan information
+5. Create new loans page
+6. Create functions to calculate new loan information
+7. Create database to be linked with calculator program
+8. Fill database with relevant university, program, and cost information 
 
 # Team Capacity
 **Asia**: 2 hours outside of class weekly.
