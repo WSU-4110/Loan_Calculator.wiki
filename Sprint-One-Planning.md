@@ -2,8 +2,8 @@
 The primary goal for this sprint is to create forms for new and existing loans and functions to calculate loan information for student loans.
 
 # User Stories
-1.
-2.
+1. As a user, I want to be able to view a database with current university information.
+2. As a user, I want to be able to be able to compare costs between universities based on info in the database.
 3.
 4.
 5. As a user, I want to be able to input information about my existing student loans.
