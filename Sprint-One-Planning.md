@@ -20,8 +20,8 @@ The primary goal for this sprint is to create forms for new and existing loans a
 4. Create functions to calculate existing loan information
 5. Create new loans page
 6. Create functions to calculate new loan information
-7. Create database to be linked with calculator program
-8. Fill database with relevant university, program, and cost information 
+7. Create database to be linked with calculator program, fill with relevant university, program, and cost information 
+8. Create options to allow user to include database information in calculations
 
 # Team Capacity
 **Asia**: 2 hours outside of class weekly.
