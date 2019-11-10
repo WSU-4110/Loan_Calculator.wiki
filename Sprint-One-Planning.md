@@ -5,7 +5,7 @@ The primary goal for this sprint is to create forms for new and existing loans a
 1. As a user, I want to have a simple non-cluttered GUI for a loan calculator.
 2. As a user, I want to be able to choose to create a new loan or enter an existing loan to do calculations on.
 3. As a user, I want to be able to input information about my existing student loans so that it will give me an idea of when I should be able to pay them off.
-4. As a user, I want to be able to receive information regarding the life of my loan and see how much interest is being compounded over the extent of the loan.
+4. As a user, I want to be able to receive information regarding the life of my loan so that I can see how much interest is being compounded over the extent of the loan and what could be done differently.
 5. As a user, I want to be able to add new loan information for any loans I want to take.
 6. As a user, I want to view information that will show me the interest and an estimated time of how long it will take me to pay it off. 
 7. As a user, I want to be able to view a database with current university information.
