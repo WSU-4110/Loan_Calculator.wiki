@@ -1,5 +1,3 @@
-# Sprint 1 Retro
-
 ## Features Completed:
 * Creating, linking, and filling a database, creating a basic layout for the application, and * Some back-end function creation.
 * Software Design- we followed good architecture and naming conventions
