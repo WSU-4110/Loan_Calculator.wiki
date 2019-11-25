@@ -1,6 +1,7 @@
 # Sprint 2 Retro
 
-## Features- we have completed creating, linking, and filling a database, creating a basic layout for the application, and * Some back-end function creation.
+## Features Completed:
+* Creating, linking, and filling a database, creating a basic layout for the application, and * Some back-end function creation.
 * Software Design- we followed good architecture and naming conventions
 * Code Reviews- code reviews were completed with each team member’s major pushes
 * Coding Convention- the code is well organized, with appropriately descriptive names
@@ -15,6 +16,9 @@
 * Demo Preparation- we plan to meet prior to class Wednesday to practice with our working demo
  
 
-#Some things we need to work on:
+## Some things we need to work on:
 * Unit testing
 * Product backlog
+
+## Summary:
+We worked together as a group and completed all of our assigned tasks, and each learned new things about C#, databases, and cohesive teamwork. We continued pushing things to Git and worked on code reviews.
