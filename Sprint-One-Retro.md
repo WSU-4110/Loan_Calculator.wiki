@@ -8,8 +8,7 @@
 * Code Commits to Github- we push code as we complete our tasks, and I have encouraged the team to test prior to pushing
 * Bug Management- We do not currently have any bugs to keep track of
 * Documentation- We are working towards the documentation listed in the document
-* Product Backlog-
-* Sprint Planning- we have made progress towards completing our tasks and should be finished by end of sprint 2.
+* Sprint Planning- we have made progress towards completing our tasks and should be finished by end of sprint 2
 * Collaboration- our team works together well and we have good communication
 * Scrum Meetings- we discuss project work and components regularly and describe what was covered in the wiki page
 * Sprint Retrospective- Retro was completed and documented on wiki
