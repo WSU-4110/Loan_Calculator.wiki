@@ -39,4 +39,10 @@ The primary goal for this sprint is to create forms for new and existing loans a
 
 11/6: Planned and assigned tasks, planned order of task completion and chosen architecture style.
 
+11/11: Continue working on assigned tasks and discuss issues
 
+11/13: Database work began and we discussed how it would be linked
+
+11/18: New loan and existing loan pages are built and we discussed adding functionality
+
+11/20: Finalize presentation and complete final steps for sprint 1
