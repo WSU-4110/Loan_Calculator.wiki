@@ -46,3 +46,9 @@ The primary goal for this sprint is to create forms for new and existing loans a
 11/18: New loan and existing loan pages are built and we discussed adding functionality
 
 11/20: Finalize presentation and complete final steps for sprint 1
+
+
+[8:06 PM, 11/25/2019] Mallory: - Asia and Jozef: implement calendar to display when loans will be paid off, maybe a textbox 
+- Joe:
+[8:08 PM, 11/25/2019] Mallory: Joe: popups for each type of loan completion date, maybe color schemes
+[8:08 PM, 11/25/2019] Mallory: mallory: ability to enter info to database, pull info from databases
