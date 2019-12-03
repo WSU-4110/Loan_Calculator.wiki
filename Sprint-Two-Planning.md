@@ -2,8 +2,8 @@
 The primary goal for this sprint is to create forms for new and existing loans and functions to calculate loan information for student loans.
 
 # User Stories
-1. As a user, I want to have a simple non-cluttered GUI for a loan calculator.
-2. As a user, I want to be able to choose to create a new loan or enter an existing loan to do calculations on.
+1. As a user, I want to be able to view each payment being made, so that I know exactly when my payments should finish the remaining balance of the loan. -JN
+2. As a user, I want to be able to view my interest rate data in a graphical representation, so that it will be easier for me to see what my rate is compared to federal averages. -JN
 3. As a user, I want to be able to input information about my existing student loans so that it will give me an idea of when I should be able to pay them off.
 4. As a user, I want to be able to receive information regarding the life of my loan so that I can see how much interest is being compounded over the extent of the loan and what could be done differently.
 5. As a user, I want to be able to add new loan information for any loans I want to take.
@@ -14,8 +14,8 @@ The primary goal for this sprint is to create forms for new and existing loans a
 
 
 # Tasks
-1. Create basic C# program form
-2. Create buttons to link to secondary pages
+1. Create timeline when payment amount will be paid off. -JN
+2. Create graphical interface to display if user is paying too much for their interest rate. -JN
 3. Create existing loans page
 4. Create functions to calculate existing loan information
 5. Create new loans page
