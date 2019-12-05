@@ -4,24 +4,14 @@ The primary goal for this sprint is to create forms for new and existing loans a
 # User Stories
 1. As a user, I want to be able to view each payment being made, so that I know exactly when my payments should finish the remaining balance of the loan. -JN
 2. As a user, I want to be able to view my interest rate data in a graphical representation, so that it will be easier for me to see what my rate is compared to federal averages. -JN
-3. As a user, I want to be able to input information about my existing student loans so that it will give me an idea of when I should be able to pay them off.
-4. As a user, I want to be able to receive information regarding the life of my loan so that I can see how much interest is being compounded over the extent of the loan and what could be done differently.
-5. As a user, I want to be able to add new loan information for any loans I want to take.
-6. As a user, I want to view information that will show me the interest and an estimated time of how long it will take me to pay it off. 
-7. As a user, I want to be able to view a database with current university information.
-8. As a user, I want to be able to be able to compare costs between universities based on info in the database.
+3. As a user I want to be able to compare how much I would be paying if I payed off my loan in 5 years or 15 years. -JM
 
 
 
 # Tasks
 1. Create timeline when payment amount will be paid off. -JN
 2. Create graphical interface to display if user is paying too much for their interest rate. -JN
-3. Create existing loans page
-4. Create functions to calculate existing loan information
-5. Create new loans page
-6. Create functions to calculate new loan information
-7. Create database to be linked with calculator program, fill with relevant university, program, and cost information 
-8. Create options to allow user to include database information in calculations
+3. Create a option to view final payments based on how many years it takes to pay it off.
 
 # Team Capacity
 **Asia**: 2 hours outside of class weekly.
