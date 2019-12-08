@@ -13,7 +13,7 @@ The primary goal for this sprint is to create forms for new and existing loans a
 # Tasks
 1. Create timeline when payment amount will be paid off. -JN
 2. Create graphical interface to display if user is paying too much for their interest rate. -JN
-3. Create a option to view final payments based on how many years it takes to pay it off.
+3. Create a option to view final payments based on how many years it takes to pay it off. -JM
 4. Add a calendar to GUI that can take an estimated start date. -AD
 5. Create, link, and populate database for monthly payments. -MB
 
